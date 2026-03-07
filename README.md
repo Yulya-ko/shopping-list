@@ -40,3 +40,4 @@
 <h2>How to Use</h2>
 <ol>
   <li>🌐 Open the app in your browser
+<p>Demo: https://shopping-list-proj.netlify.app/</p>
